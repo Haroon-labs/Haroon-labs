@@ -77,6 +77,7 @@ class GitHubClient:
             after = repos.get("pageInfo", {}).get("endCursor")
 
         return {
+            "id": viewer.get("id"),
             "login": viewer.get("login"),
             "follower_count": viewer.get("followers", {}).get("totalCount", 0),
             "total_repos": viewer.get("repositories", {}).get("totalCount", 0),
@@ -85,11 +86,13 @@ class GitHubClient:
         }
 
     def get_repo_commit_history(
-        self, owner: str, repo: str, walk_history: bool = False
+        self, owner: str, repo: str, author_id: str, walk_history: bool = False
     ) -> Dict:
         """Fetch commit history for a repo, tolerating inaccessible repositories."""
         try:
-            variables = GitHubGraphQLQueries.get_repo_summary_variables(owner, repo)
+            variables = GitHubGraphQLQueries.get_repo_summary_variables(
+                owner, repo, author_id
+            )
             result = self._execute_query(
                 GitHubGraphQLQueries.REPO_SUMMARY_QUERY, variables
             )
@@ -118,7 +121,7 @@ class GitHubClient:
 
             while True:
                 variables = GitHubGraphQLQueries.get_repo_commit_history_variables(
-                    owner, repo, after=after
+                    owner, repo, author_id, after=after
                 )
                 result = self._execute_query(
                     GitHubGraphQLQueries.REPO_COMMIT_HISTORY_QUERY, variables
@@ -172,7 +175,7 @@ class GitHubClient:
 
         for repo_info in profile["repositories"]:
             commit_data = self.get_repo_commit_history(
-                repo_info["owner"], repo_info["name"]
+                repo_info["owner"], repo_info["name"], profile["id"]
             )
             repo_info["total_commits"] = commit_data["total_commits"]
             total_commits += commit_data["total_commits"]
