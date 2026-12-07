@@ -6,8 +6,9 @@ on:
       - main
 
   schedule:
-    # Run every 6 hours (always keeps stats fresh)
-    - cron: "0 */6 * * *"
+    # Run daily at midnight German time
+    - cron: "0 0 * * *"
+      timezone: "Europe/Berlin"
 
   # Allow manual trigger
   workflow_dispatch:
