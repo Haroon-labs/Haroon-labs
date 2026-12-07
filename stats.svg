@@ -36,8 +36,8 @@ text { font-family: 'Courier New', Consolas, monospace; font-size: 13px; }
 <text x="185" y="182" textLength="243" lengthAdjust="spacingAndGlyphs" class="dots">........................................</text>
 <text x="618" y="182" text-anchor="end" class="fg">German, English, Persian</text>
 <text x="0" y="204" class="fg">Hobbies.Technical:</text>
-<text x="185" y="204" textLength="144" lengthAdjust="spacingAndGlyphs" class="dots">.......................</text>
-<text x="618" y="204" text-anchor="end" class="fg">LLM Fine-tuning, Software development</text>
+<text x="185" y="204" textLength="106" lengthAdjust="spacingAndGlyphs" class="dots">.................</text>
+<text x="618" y="204" text-anchor="end" class="fg">Automation, AI Tools, Software development</text>
 <text x="0" y="226" class="fg">Hobbies.Sports/Fitness:</text>
 <text x="185" y="226" textLength="159" lengthAdjust="spacingAndGlyphs" class="dots">..........................</text>
 <text x="618" y="226" text-anchor="end" class="fg">Fitness, Jogging, Cycling, Swimming</text>
@@ -48,8 +48,8 @@ text { font-family: 'Courier New', Consolas, monospace; font-size: 13px; }
 <text x="618" y="292" text-anchor="end" class="fg">12 | Stars 4 | Followers 1</text>
 <text x="0" y="314" class="fg">Commits:</text>
 <text x="185" y="314" textLength="402" lengthAdjust="spacingAndGlyphs" class="dots">...................................................................</text>
-<text x="618" y="314" text-anchor="end" class="fg">329</text>
+<text x="618" y="314" text-anchor="end" class="fg">331</text>
 <text x="0" y="336" class="fg">Lines of Code:</text>
 <text x="185" y="336" textLength="220" lengthAdjust="spacingAndGlyphs" class="dots">....................................</text>
-<text x="618" y="336" text-anchor="end" class="fg">129,392 (+129,392, -50,754)</text>
+<text x="618" y="336" text-anchor="end" class="fg">129,395 (+129,395, -50,757)</text>
 </svg>
