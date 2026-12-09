@@ -19,7 +19,7 @@ text { font-family: 'Courier New', Consolas, monospace; font-size: 13px; }
 <text x="618" y="50" text-anchor="end" class="fg">Windows 11, macOS, Linux</text>
 <text x="0" y="72" class="fg">Uptime:</text>
 <text x="185" y="72" textLength="212" lengthAdjust="spacingAndGlyphs" class="dots">...................................</text>
-<text x="618" y="72" text-anchor="end" class="fg">25 years, 11 months, 13 days</text>
+<text x="618" y="72" text-anchor="end" class="fg">25 years, 11 months, 14 days</text>
 <text x="0" y="94" class="fg">Host:</text>
 <text x="185" y="94" textLength="296" lengthAdjust="spacingAndGlyphs" class="dots">.................................................</text>
 <text x="618" y="94" text-anchor="end" class="fg">C&amp;A GmbH &amp; Co. KG</text>
